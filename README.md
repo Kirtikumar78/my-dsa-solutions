@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0066-plus-one](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0090-subsets-ii) |
+| [0216-combination-sum-iii](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0216-combination-sum-iii) |
 | [0978-valid-mountain-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0978-valid-mountain-array) |
 ## Backtracking
 |  |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0040-combination-sum-ii](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0090-subsets-ii) |
+| [0216-combination-sum-iii](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0216-combination-sum-iii) |
 ## Bit Manipulation
 |  |
 | ------- |

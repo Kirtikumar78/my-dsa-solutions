@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0020-valid-parentheses](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0032-longest-valid-parentheses) |
 | [0071-simplify-path](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0071-simplify-path) |
+| [0739-daily-temperatures](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0739-daily-temperatures) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0957-minimum-add-to-make-parentheses-valid) |
 ## Bracket Sequences
 |  |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0078-subsets](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0216-combination-sum-iii) |
+| [0739-daily-temperatures](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0739-daily-temperatures) |
 | [0978-valid-mountain-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0978-valid-mountain-array) |
 ## Backtracking
 |  |
@@ -106,4 +108,8 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0957-minimum-add-to-make-parentheses-valid) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->

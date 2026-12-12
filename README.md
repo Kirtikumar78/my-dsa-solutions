@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0216-combination-sum-iii](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0216-combination-sum-iii) |
 | [0739-daily-temperatures](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0739-daily-temperatures) |
 | [0978-valid-mountain-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0978-valid-mountain-array) |
+| [1603-running-sum-of-1d-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1603-running-sum-of-1d-array) |
 ## Backtracking
 |  |
 | ------- |
@@ -112,4 +113,8 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0739-daily-temperatures) |
+## Prefix Sum
+|  |
+| ------- |
+| [1603-running-sum-of-1d-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1603-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->

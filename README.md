@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0078-subsets](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0216-combination-sum-iii) |
+| [0724-find-pivot-index](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0739-daily-temperatures) |
 | [0978-valid-mountain-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0978-valid-mountain-array) |
 | [1603-running-sum-of-1d-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1603-running-sum-of-1d-array) |
@@ -116,5 +117,6 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0724-find-pivot-index) |
 | [1603-running-sum-of-1d-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1603-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->

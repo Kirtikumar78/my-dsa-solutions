@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0739-daily-temperatures](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0739-daily-temperatures) |
 | [0978-valid-mountain-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0978-valid-mountain-array) |
 | [1603-running-sum-of-1d-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1603-running-sum-of-1d-array) |
+| [1833-find-the-highest-altitude](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1833-find-the-highest-altitude) |
 | [2102-find-the-middle-index-in-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/2102-find-the-middle-index-in-array) |
 ## Backtracking
 |  |
@@ -120,5 +121,6 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | ------- |
 | [0724-find-pivot-index](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0724-find-pivot-index) |
 | [1603-running-sum-of-1d-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1603-running-sum-of-1d-array) |
+| [1833-find-the-highest-altitude](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1833-find-the-highest-altitude) |
 | [2102-find-the-middle-index-in-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/2102-find-the-middle-index-in-array) |
 <!---LeetCode Topics End-->

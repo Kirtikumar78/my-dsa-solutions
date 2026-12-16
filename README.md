@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0160-intersection-of-two-linked-lists](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0523-continuous-subarray-sum](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0525-contiguous-array) |
+| [0966-binary-subarrays-with-sum](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0966-binary-subarrays-with-sum) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0525-contiguous-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0525-contiguous-array) |
 | [0724-find-pivot-index](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0739-daily-temperatures) |
+| [0966-binary-subarrays-with-sum](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0966-binary-subarrays-with-sum) |
 | [0978-valid-mountain-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0978-valid-mountain-array) |
 | [1514-minimum-value-to-get-positive-step-by-step-sum](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1514-minimum-value-to-get-positive-step-by-step-sum) |
 | [1603-running-sum-of-1d-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1603-running-sum-of-1d-array) |
@@ -128,6 +130,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0523-continuous-subarray-sum](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0525-contiguous-array) |
 | [0724-find-pivot-index](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0724-find-pivot-index) |
+| [0966-binary-subarrays-with-sum](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0966-binary-subarrays-with-sum) |
 | [1514-minimum-value-to-get-positive-step-by-step-sum](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1514-minimum-value-to-get-positive-step-by-step-sum) |
 | [1603-running-sum-of-1d-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1603-running-sum-of-1d-array) |
 | [1833-find-the-highest-altitude](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1833-find-the-highest-altitude) |
@@ -136,4 +139,8 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0523-continuous-subarray-sum) |
+## Sliding Window
+|  |
+| ------- |
+| [0966-binary-subarrays-with-sum](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0966-binary-subarrays-with-sum) |
 <!---LeetCode Topics End-->

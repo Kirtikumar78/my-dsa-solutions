@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0142-linked-list-cycle-ii](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0160-intersection-of-two-linked-lists) |
+| [0525-contiguous-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0525-contiguous-array) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0078-subsets](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0090-subsets-ii) |
 | [0216-combination-sum-iii](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0216-combination-sum-iii) |
+| [0525-contiguous-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0525-contiguous-array) |
 | [0724-find-pivot-index](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0739-daily-temperatures) |
 | [0978-valid-mountain-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0978-valid-mountain-array) |
@@ -120,6 +122,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 ## Prefix Sum
 |  |
 | ------- |
+| [0525-contiguous-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0525-contiguous-array) |
 | [0724-find-pivot-index](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0724-find-pivot-index) |
 | [1514-minimum-value-to-get-positive-step-by-step-sum](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1514-minimum-value-to-get-positive-step-by-step-sum) |
 | [1603-running-sum-of-1d-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1603-running-sum-of-1d-array) |

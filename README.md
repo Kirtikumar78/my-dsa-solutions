@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0525-contiguous-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0525-contiguous-array) |
 | [0966-binary-subarrays-with-sum](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0966-binary-subarrays-with-sum) |
 | [1370-count-number-of-nice-subarrays](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1370-count-number-of-nice-subarrays) |
+| [1694-make-sum-divisible-by-p](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1694-make-sum-divisible-by-p) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1370-count-number-of-nice-subarrays](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1370-count-number-of-nice-subarrays) |
 | [1514-minimum-value-to-get-positive-step-by-step-sum](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1514-minimum-value-to-get-positive-step-by-step-sum) |
 | [1603-running-sum-of-1d-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1603-running-sum-of-1d-array) |
+| [1694-make-sum-divisible-by-p](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1694-make-sum-divisible-by-p) |
 | [1833-find-the-highest-altitude](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1833-find-the-highest-altitude) |
 | [2102-find-the-middle-index-in-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/2102-find-the-middle-index-in-array) |
 ## Backtracking
@@ -137,6 +139,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1370-count-number-of-nice-subarrays](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1370-count-number-of-nice-subarrays) |
 | [1514-minimum-value-to-get-positive-step-by-step-sum](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1514-minimum-value-to-get-positive-step-by-step-sum) |
 | [1603-running-sum-of-1d-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1603-running-sum-of-1d-array) |
+| [1694-make-sum-divisible-by-p](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1694-make-sum-divisible-by-p) |
 | [1833-find-the-highest-altitude](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1833-find-the-highest-altitude) |
 | [2102-find-the-middle-index-in-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/2102-find-the-middle-index-in-array) |
 ## Pigeonhole Principle

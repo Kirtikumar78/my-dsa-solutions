@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0142-linked-list-cycle-ii](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0908-middle-of-the-linked-list](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0908-middle-of-the-linked-list) |
+| [2917-count-pairs-whose-sum-is-less-than-target](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/2917-count-pairs-whose-sum-is-less-than-target) |
 ## Hash Table
 |  |
 | ------- |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [1694-make-sum-divisible-by-p](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1694-make-sum-divisible-by-p) |
 | [1833-find-the-highest-altitude](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/1833-find-the-highest-altitude) |
 | [2102-find-the-middle-index-in-array](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/2102-find-the-middle-index-in-array) |
+| [2917-count-pairs-whose-sum-is-less-than-target](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/2917-count-pairs-whose-sum-is-less-than-target) |
 ## Backtracking
 |  |
 | ------- |
@@ -166,4 +168,9 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0015-3sum](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0018-4sum) |
+| [2917-count-pairs-whose-sum-is-less-than-target](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/2917-count-pairs-whose-sum-is-less-than-target) |
+## Binary Search
+|  |
+| ------- |
+| [2917-count-pairs-whose-sum-is-less-than-target](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/2917-count-pairs-whose-sum-is-less-than-target) |
 <!---LeetCode Topics End-->

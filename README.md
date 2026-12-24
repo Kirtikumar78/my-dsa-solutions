@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 | [0020-valid-parentheses](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0032-longest-valid-parentheses) |
 | [0071-simplify-path](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0071-simplify-path) |
+| [0225-implement-stack-using-queues](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0225-implement-stack-using-queues) |
 | [0739-daily-temperatures](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0739-daily-temperatures) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0957-minimum-add-to-make-parentheses-valid) |
 ## Bracket Sequences
@@ -173,4 +174,12 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [2917-count-pairs-whose-sum-is-less-than-target](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/2917-count-pairs-whose-sum-is-less-than-target) |
+## Design
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0225-implement-stack-using-queues) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/Kirtikumar78/my-dsa-solutions/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
